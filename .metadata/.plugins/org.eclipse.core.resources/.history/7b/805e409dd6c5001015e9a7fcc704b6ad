@@ -1,0 +1,20 @@
+package com.example.demo.service;
+
+public class PDFDocumentService {
+	
+	public void readData()
+	{
+		
+	}
+	
+	public void processData()
+	{
+		
+	}
+	
+	public String printData()
+	{
+		
+	}
+
+}

@@ -1,0 +1,17 @@
+package com.example.demo.service;
+
+public class ExcelServisceImpl extends DocumentServiceAB{
+
+	@Override
+	public void processData() {
+		// TODO Auto-generated method stub
+		System.out.println("");
+	}
+
+	@Override
+	public String printData() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

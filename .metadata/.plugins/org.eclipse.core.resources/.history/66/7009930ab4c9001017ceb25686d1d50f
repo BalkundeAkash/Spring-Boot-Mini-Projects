@@ -1,0 +1,15 @@
+package com.example.demo.service;
+
+import com.example.demo.entity.Doctor;
+
+public interface DoctorService {
+
+	void deleteDoctor(int id);
+	
+	void saveDoctor(Doctor d);
+	
+	Doctor getDoctor(int id);
+	
+	
+	
+}

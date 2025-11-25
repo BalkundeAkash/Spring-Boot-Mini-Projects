@@ -1,0 +1,19 @@
+package com.example.demo.controller;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.example.demo.service.PDFDocumentService;
+
+@RestController
+public class DocumentController {
+
+	@GetMapping("print")
+	public String printInvoice() {
+		PDFDocumentService ps = new PDFDocumentService();
+		ps.readData();
+		ps.processData();
+		return ps.printData();
+	}
+
+}

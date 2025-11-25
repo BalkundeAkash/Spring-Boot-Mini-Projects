@@ -1,0 +1,18 @@
+package com.example.demo.controller;
+
+import org.springframework.web.bind.annotation.RestController;
+
+import com.example.demo.service.DocuementService;
+import com.example.demo.service.ExcelDocumentService;
+
+@RestController
+public class DocumentController {
+
+	public String printInvoice() {
+		DocuementService excelDocumentService = new ExcelDocumentService();
+
+		excelDocumentService.readData();
+		excelDocumentService.processData();
+		return excelDocumentService.printData();
+	}
+}

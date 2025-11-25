@@ -1,0 +1,26 @@
+package com.example.demo.service;
+
+import com.example.demo.entity.Doctor;
+
+@service
+public class DoctorServiceImpl implements DoctorService{
+
+	@Override
+	public void deleteDoctor(int id) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void saveDoctor(Doctor d) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public Doctor getDoctor(int id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

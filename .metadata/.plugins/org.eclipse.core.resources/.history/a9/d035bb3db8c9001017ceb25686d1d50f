@@ -1,0 +1,29 @@
+package com.example.demo.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.example.demo.entity.Bank;
+import com.example.demo.service.BankService;
+
+@RestController
+public class BankController {
+
+	@Autowired
+	BankService bankService;
+
+	@PostMapping
+	String addBank(@RequestBody Bank bank) {
+		bankService.saveCustomer(bank);
+		return "Bank added";
+	}
+	
+	
+	String deletBank( int id)
+	{
+		
+	}
+
+}

@@ -1,0 +1,11 @@
+package com.example.demo.service;
+
+import com.example.demo.entity.Bank;
+
+public class BankService {
+	
+	void saveCustomer(Bank bank);
+	
+	
+
+}

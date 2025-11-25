@@ -1,0 +1,11 @@
+package com.example.demo.factory;
+
+public class Factory {
+	
+	
+	createObject(String type)
+	{
+		
+	}
+
+}

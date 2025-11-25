@@ -1,0 +1,11 @@
+package com.example.demo.factory;
+
+public class Factory {
+	
+	
+	public static Object createObject(String type)
+	{
+		if(type.equals("pdf"))
+	}
+
+}

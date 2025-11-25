@@ -1,0 +1,14 @@
+package com.example.demo.service;
+
+public class ExcelDocuementService {
+	
+	public void readData()
+	{
+		System.out.println("Reading Data from DB");
+	}
+
+	public void processData()
+	{
+		System.out.println("proceeing Data for Excel");
+	}
+}

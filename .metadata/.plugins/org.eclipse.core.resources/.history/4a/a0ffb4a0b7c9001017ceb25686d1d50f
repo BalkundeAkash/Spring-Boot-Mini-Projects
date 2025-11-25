@@ -1,0 +1,31 @@
+package com.example.demo.service;
+
+import org.springframework.stereotype.Service;
+
+import com.example.demo.entity.Bank;
+import com.example.demo.repository.BankRepository;
+
+@Service
+public class BankServiceImpl  implements BankService{
+
+	BankRepository bankRepository;
+	
+	@Override
+	public void saveCustomer(Bank bank) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void deletedBank(int id) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public Bank getBank(int id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

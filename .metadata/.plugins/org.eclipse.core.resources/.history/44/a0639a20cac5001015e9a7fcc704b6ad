@@ -1,0 +1,27 @@
+package com.example.demo.service;
+
+import com.example.demo.entity.Student;
+
+public class StudentService {
+
+	public void saveStudent(Student  s)
+	{
+		
+	}
+	
+	public void getStudent()
+	{
+		
+	}
+	
+	public Student getStudentById(int id)
+	{
+		return "";
+		
+	}
+	
+	public void deleteStudent()
+	{
+		
+	}
+}

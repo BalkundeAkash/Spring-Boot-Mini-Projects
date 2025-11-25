@@ -1,0 +1,32 @@
+package com.example.demo.service;
+
+import org.springframework.stereotype.Service;
+
+import com.example.demo.entity.Customer;
+import com.example.demo.repository.CustomerRepository;
+
+@Service
+public class CustomerServiceImpl implements CustomerService{
+
+	CustomerRepository cr;
+	
+	
+	@Override
+	public void saveCustomer(Customer c) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void deleteCusomter(int id) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public Customer getCustomer(int id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

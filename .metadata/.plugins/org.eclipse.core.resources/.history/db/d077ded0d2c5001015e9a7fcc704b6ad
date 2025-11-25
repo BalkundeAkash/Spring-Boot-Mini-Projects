@@ -1,0 +1,25 @@
+package com.example.demo.service;
+
+import javax.print.Doc;
+
+public class ExcelDocumentService  implements DocuementService{
+
+	@Override
+	public void readData() {
+		// TODO Auto-generated method stub
+		System.out.println("");
+	}
+
+	@Override
+	public void processData() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public String printData() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

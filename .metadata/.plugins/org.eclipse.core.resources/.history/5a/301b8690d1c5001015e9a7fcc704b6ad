@@ -1,0 +1,9 @@
+package com.example.demo.serivce;
+
+public class ExcelDocuementService {
+
+	getDataFromExcel()
+	{
+		System.out.println("Read Data");
+	}
+}

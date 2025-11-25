@@ -1,0 +1,22 @@
+package com.example.demo.service;
+
+public class PDFDocumentService {
+	
+	public void readData()
+	{
+		System.out.println("Read Data from Db");
+		
+	}
+	
+	public void processData()
+	{
+		System.out.println("Processing Data for PDF");
+	}
+	
+	public String printData()
+	{
+		System.out.println("printing Data");
+		return"pdf";
+	}
+
+}
